@@ -97,8 +97,6 @@
 </p>
 
 
-
-
 <br/>
 
 <h3 align="center">✨ My Memories Will Be Part of the Sky ✨</h3>
@@ -108,3 +106,13 @@
        width="350"
        alt="My Memories Will Be Part of the Sky"/>
 </p>
+
+## 🌊 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [Gulf of California SST Trends](https://github.com/AndreaMG6/gulf-of-california-sst-trends) | 40+ years of ocean warming near Mazatlán: Python, xarray, trend mapping |
+
+<a href="https://github.com/AndreaMG6/gulf-of-california-sst-trends">
+  <img src="https://raw.githubusercontent.com/AndreaMG6/gulf-of-california-sst-trends/main/figures/sst_trend_map.png" width="350" alt="SST trend map">
+</a>

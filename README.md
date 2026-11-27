@@ -5,15 +5,15 @@
   <img src="https://komarev.com/ghpvc/?username=andreamg6&label=Profile%20views&color=0e75b6&style=flat" alt="andreamg6" />
 </p>
 
-🔭 I’m currently working on This repository!
+🔭 I’m currently working on: This repository!
 
-🌱 I’m currently learning Fortran
+🌱 I’m currently learning: Fortran
 
-👯 I’m looking to collaborate on any project that requires my skills as data analyst
+👯 I’m looking to: collaborate on any project that requires my skills as data analyst
 
-📫 How to reach me kandrea.garcia7@gmail.com
+📫 How to reach me: kandrea.garcia7@gmail.com
 
-⚡ Fun fact I know over 500 Pokemon cries and I am able to successfully identify them. I recognize these 8bit and 16bit sounds pretty well 🤓
+⚡ Fun fact: I know over 500 Pokemon cries and I am able to successfully identify them. I recognize these 8bit and 16bit sounds pretty well 🤓
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
